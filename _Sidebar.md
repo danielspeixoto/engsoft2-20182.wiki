@@ -7,6 +7,6 @@
 ## Documentação
 0. [[Home]]
 1. [[Documento de Requisitos]]
-   1.[[Introdução]](Documento-de-requisitos#1-introdução)
+   1.[Introdução](Documento-de-requisitos#1-introdução)
 3. [[Padrões de codificação]]
 
